@@ -1,0 +1,28 @@
+/* Basic styling and print certificate */
+:root {
+  --brand: #0d6efd;
+}
+
+#app-enter {
+  animation: fadeIn .2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card-hover { transition: transform .08s ease-in; }
+.card-hover:hover { transform: translateY(-2px); }
+
+/* Certificate print layout */
+@media print {
+  body { background: #fff !important; }
+  nav, footer, #alert-area { display: none !important; }
+  .certificate-page {
+    width: 100%;
+    margin: 0;
+    padding: 40px;
+    border: 2px solid #333;
+  }
+}
